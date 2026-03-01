@@ -8,9 +8,13 @@
     "start": "next start"
   },
   "dependencies": {
+    "@hono/node-server": "^1.19.9",
+    "@hono/node-ws": "^1.3.0",
+    "@rivetkit/next-js": "^2.1.3",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "rivetkit": "^2.1.3"
   },
   "devDependencies": {
     "@types/node": "^20",
