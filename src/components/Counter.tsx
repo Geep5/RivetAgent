@@ -6,8 +6,6 @@ import type { registry } from "../rivet/actors";
 
 export const { useActor } = createRivetKit<typeof registry>({
 	endpoint: process.env.NEXT_PUBLIC_RIVET_ENDPOINT ?? "http://localhost:3000/api/rivet",
-	namespace: process.env.NEXT_PUBLIC_RIVET_NAMESPACE,
-	token: process.env.NEXT_PUBLIC_RIVET_TOKEN,
 });
 
 export function Counter() {
